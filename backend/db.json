@@ -1,0 +1,17 @@
+{
+  "contacts": [
+    { "id": 1, "name": "Sarah Johnson", "email": "sarah.j@techflow.com", "company": "TechFlow", "status": "Active", "lastContact": "2h ago", "avatar": "S" },
+    { "id": 2, "name": "Michael Chen", "email": "m.chen@nova.ai", "company": "Nova AI", "status": "Lead", "lastContact": "1 day ago", "avatar": "M" },
+    { "id": 3, "name": "Elena Rodriguez", "email": "elena@skyline.io", "company": "Skyline", "status": "Inactive", "lastContact": "2 weeks ago", "avatar": "E" }
+  ],
+  "leads": [
+    { "id": 1, "name": "EcoVibe Solutions", "value": "12,000", "priority": "Medium", "owner": "Alex", "stage": "new" },
+    { "id": 2, "name": "Stellar Logistics", "value": "8,500", "priority": "High", "owner": "Alex", "stage": "new" },
+    { "id": 3, "name": "Oceanic Ventures", "value": "25,000", "priority": "Low", "owner": "Sarah", "stage": "contacted" },
+    { "id": 4, "name": "Zenify Corp", "value": "45,000", "priority": "High", "owner": "Alex", "stage": "qualified" }
+  ],
+  "tasks": [
+    { "id": 1, "title": "Follow-up with Sarah Johnson regarding the proposal", "related": "Sarah Johnson", "due": "Today, 2:00 PM", "priority": "High", "completed": false },
+    { "id": 2, "title": "Send contract draft to EcoVibe Solutions", "related": "EcoVibe Solutions", "due": "Today, 5:00 PM", "priority": "High", "completed": false }
+  ]
+}
